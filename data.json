@@ -1,5 +1,75 @@
 [
  {
+  "name": "Crimson Rose, Llc",
+  "round": "Seed",
+  "amt": 1.5,
+  "date": "2026-11-30",
+  "inv": "",
+  "fnd": "N/A Helianthus Management, LLC, James Fickel",
+  "sec": "Other Technology",
+  "hq": "Austin, TX",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2158681/000215868126000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Pinpoint Analytics Inc.",
+  "round": "Seed",
+  "amt": 1.05,
+  "date": "2026-11-27",
+  "inv": "",
+  "fnd": "James Carr, Kip Frey, Mark Zurada, Austin Rabine",
+  "sec": "Other Technology",
+  "hq": "Manalapan, NJ",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2039044/000203904426000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Hardshell Inc",
+  "round": "Seed",
+  "amt": 4.25,
+  "date": "2026-11-25",
+  "inv": "",
+  "fnd": "Andrew Schoka, Hunter Moore, Uday Gupta",
+  "sec": "Other",
+  "hq": "Charlottesville, VA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2087718/000208771826000003/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Mirambio, Inc.",
+  "round": "Seed",
+  "amt": 2.8,
+  "date": "2026-11-24",
+  "inv": "",
+  "fnd": "Andrew Phillips, John Athanasopoulos, Ali Behbahani, Carlo Rizzuto",
+  "sec": "Biotechnology",
+  "hq": "Watertown, MA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2167433/000216743326000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Nexo Therapeutics, Inc.",
+  "round": "Seed",
+  "amt": 7.8,
+  "date": "2026-11-24",
+  "inv": "",
+  "fnd": "Andrew Phillips, Ali Behbahani, Carlo Rizzuto, John Athanasopoulos",
+  "sec": "Biotechnology",
+  "hq": "Watertown, MA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/1955319/000195531926000003/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "1145 Wash Blvd Llc",
   "round": "Seed",
   "amt": 0.71,
@@ -14,6 +84,34 @@
   "via": "SEC Form D"
  },
  {
+  "name": "Schaefer Brush Holdco, Llc",
+  "round": "Seed",
+  "amt": 8.21,
+  "date": "2026-11-23",
+  "inv": "",
+  "fnd": "Paul Guarino, Patricia Graver, John Surma, Gonzalo Martinez Juesas, Ana Winters, Adam Gates",
+  "sec": "Manufacturing",
+  "hq": "Waukesha, WI",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2166500/000216650026000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Shepherd Traverse City, Llc",
+  "round": "Seed",
+  "amt": 0.88,
+  "date": "2026-11-23",
+  "inv": "",
+  "fnd": "John Conley",
+  "sec": "Commercial",
+  "hq": "Bethesda, MD",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2166955/000216695526000001/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Pacific Thermae Group Inc.",
   "round": "Seed",
   "amt": 2.65,
@@ -25,6 +123,48 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2111756/000211175626000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Integrigen, Llc",
+  "round": "Seed",
+  "amt": 0.4,
+  "date": "2026-11-20",
+  "inv": "",
+  "fnd": "D Thomas",
+  "sec": "Biotechnology",
+  "hq": "Boulder, CO",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2166869/000089225126000190/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Nbp Foundry Llc",
+  "round": "Seed",
+  "amt": 1.81,
+  "date": "2026-11-20",
+  "inv": "",
+  "fnd": "Marc Esrig, Ron Schinik",
+  "sec": "Commercial",
+  "hq": "New Rochelle, NY",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2163199/000216319926000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Blue Gum Series Of Loan Llc",
+  "round": "Seed",
+  "amt": 1.45,
+  "date": "2026-11-19",
+  "inv": "",
+  "fnd": "Johannes Gottschalk",
+  "sec": "Residential",
+  "hq": "Las Vegas, NV",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2166032/000216603226000001/",
   "via": "SEC Form D"
  },
  {
@@ -126,6 +266,34 @@
   "via": "SEC Form D"
  },
  {
+  "name": "La Lupita Founders, Llc",
+  "round": "Seed",
+  "amt": 0.56,
+  "date": "2026-11-16",
+  "inv": "",
+  "fnd": "Ramirez Carlos, Christain Fuentes",
+  "sec": "Restaurants",
+  "hq": "Dallas, TX",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/1995552/000199555226000002/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Metai Technology Inc",
+  "round": "Seed",
+  "amt": 1.33,
+  "date": "2026-11-16",
+  "inv": "",
+  "fnd": "Daniel Uajiarapan",
+  "sec": "Computers",
+  "hq": "Dover, DE",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2154468/000215446826000001/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Hvc Woodstock Llc",
   "round": "Seed",
   "amt": 0.75,
@@ -193,6 +361,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2088772/000106299326006278/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Nc Sanford 87 Holdco, Llc",
+  "round": "Seed",
+  "amt": 8.5,
+  "date": "2026-11-13",
+  "inv": "",
+  "fnd": "John Allen",
+  "sec": "Commercial",
+  "hq": "Raleigh, NC",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2167428/000216742826000001/",
   "via": "SEC Form D"
  },
  {
@@ -336,6 +518,20 @@
   "via": "SEC Form D"
  },
  {
+  "name": "Tlc Viridian Co-Invest Llc",
+  "round": "Seed",
+  "amt": 1.35,
+  "date": "2026-11-10",
+  "inv": "",
+  "fnd": "Robert Gandy IV",
+  "sec": "Other",
+  "hq": "Austin, TX",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2167455/000216745526000001/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "American Ai Logistics, Inc.",
   "round": "Seed",
   "amt": 0.76,
@@ -431,6 +627,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2159366/000215936626000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Lawvek Ai, Inc.",
+  "round": "Seed",
+  "amt": 0.31,
+  "date": "2026-11-07",
+  "inv": "",
+  "fnd": "Amrit Khandelwal",
+  "sec": "Other Technology",
+  "hq": "Dover, DE",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2167394/000216739426000001/",
   "via": "SEC Form D"
  },
  {
@@ -546,6 +756,20 @@
   "via": "SEC Form D"
  },
  {
+  "name": "Signtraker Group, Llc",
+  "round": "Seed",
+  "amt": 0.3,
+  "date": "2026-11-06",
+  "inv": "",
+  "fnd": "Daniel Deist, Vladimir Cvetkov, Douglas Deist",
+  "sec": "Other",
+  "hq": "Gaithersburg, MD",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2166218/000216621826000001/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Panama-based Efy Finance",
   "round": "Seed",
   "amt": 5.0,
@@ -627,6 +851,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2050068/000101410826000069/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Storage Stache Columbia Station Llc",
+  "round": "Seed",
+  "amt": 2.1,
+  "date": "2026-11-05",
+  "inv": "",
+  "fnd": "Storage Concepts Columbia Station LLC Storage Concepts Columbia Station LLC, Blake Knisely, Lewis Kalo, IV",
+  "sec": "Other",
+  "hq": "Columbia Station, OH",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2167434/000216743426000001/",
   "via": "SEC Form D"
  },
  {
@@ -865,6 +1103,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2166454/000216645426000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Lossless Ltd Liability Co",
+  "round": "Seed",
+  "amt": 1.05,
+  "date": "2026-11-03",
+  "inv": "",
+  "fnd": "Greg Nobile, John Brant",
+  "sec": "Other",
+  "hq": "New York, NY",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2166960/000216696026000001/",
   "via": "SEC Form D"
  },
  {
@@ -1257,6 +1509,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2165371/000140508626000970/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Intrafield Inc.",
+  "round": "Seed",
+  "amt": 1.0,
+  "date": "2026-10-29",
+  "inv": "",
+  "fnd": "Michael Siegel, Riaz Valani, Aneel Chima",
+  "sec": "Other Technology",
+  "hq": "Ojai, CA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2165307/000216530726000001/",
   "via": "SEC Form D"
  },
  {
@@ -2394,6 +2660,20 @@
   "via": "SEC Form D"
  },
  {
+  "name": "East Bound Investors Llc",
+  "round": "Seed",
+  "amt": 2.13,
+  "date": "2026-10-16",
+  "inv": "",
+  "fnd": "Joel Kelman",
+  "sec": "Residential",
+  "hq": "Marietta, GA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2151607/000215160726000001/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Conexeu Sciences Inc.",
   "round": "Seed",
   "amt": 1.5,
@@ -3528,6 +3808,20 @@
   "via": "SEC Form D"
  },
  {
+  "name": "Up Next Lifestyle, Llc",
+  "round": "Seed",
+  "amt": 0.39,
+  "date": "2026-10-01",
+  "inv": "",
+  "fnd": "Jaime Taveras",
+  "sec": "Residential",
+  "hq": "Fort Myers, FL",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2167005/000216700526000001/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Bueno Ltd.",
   "round": "Seed",
   "amt": 2.4,
@@ -3861,6 +4155,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2163334/000216333426000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Chargehives Inc.",
+  "round": "Seed",
+  "amt": 0.75,
+  "date": "2026-09-29",
+  "inv": "",
+  "fnd": "Murat Erturk, Kaan Erturk, John Brown",
+  "sec": "Other Energy",
+  "hq": "Princeton, NJ",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2167480/000216748026000001/",
   "via": "SEC Form D"
  },
  {
@@ -4886,6 +5194,20 @@
   "via": "SEC Form D"
  },
  {
+  "name": "Great Many, Inc.",
+  "round": "Seed",
+  "amt": 7.8,
+  "date": "2026-09-14",
+  "inv": "",
+  "fnd": "Steve Klebanow, Michael Pollak, Andrew Black, Chris Martone",
+  "sec": "Other Health Care",
+  "hq": "New York, NY",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2161214/000216121426000001/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Copperpilot, Inc.",
   "round": "Seed",
   "amt": 0.3,
@@ -5180,6 +5502,20 @@
   "via": "SEC Form D"
  },
  {
+  "name": "One Dosh Inc.",
+  "round": "Seed",
+  "amt": 6.65,
+  "date": "2026-08-13",
+  "inv": "",
+  "fnd": "Jackson Ukuevo, Godwin Okoye, Osinowo Rabiu",
+  "sec": "Other Technology",
+  "hq": "New York, NY",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2113647/000211364726000004/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Omnibuds, Inc.",
   "round": "Seed",
   "amt": 3.0,
@@ -5443,6 +5779,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2159436/000215943626000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Ums Montcalm County Urs Lithotripsy, Llc",
+  "round": "Seed",
+  "amt": 0.47,
+  "date": "2026-06-01",
+  "inv": "",
+  "fnd": "Lori Doyle, Lindsay Hilbelink",
+  "sec": "Other Health Care",
+  "hq": "Westborough, MA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2166001/000216600126000002/",
   "via": "SEC Form D"
  },
  {
