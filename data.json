@@ -168,6 +168,20 @@
   "via": "SEC Form D"
  },
  {
+  "name": "Hpt Holdco Llc",
+  "round": "Seed",
+  "amt": 8.38,
+  "date": "2026-11-18",
+  "inv": "",
+  "fnd": "Michael Wirth, Daniel Counsell",
+  "sec": "Manufacturing",
+  "hq": "Milwaukee, WI",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2159498/000215949826000001/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Spi Briarcrest Equity, Llc",
   "round": "Seed",
   "amt": 1.0,
@@ -207,6 +221,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2164873/000216487326000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Columbia St. Equity Wildwood Llc",
+  "round": "Seed",
+  "amt": 2.54,
+  "date": "2026-11-17",
+  "inv": "",
+  "fnd": "Jefferson Jallo, Gregory Gossard, Brad Adams, Patrick Harper",
+  "sec": "Commercial",
+  "hq": "Washington, DC",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2167377/000216737726000001/",
   "via": "SEC Form D"
  },
  {
@@ -291,6 +319,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2154468/000215446826000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "13433 State Highway Ltd Partner, Llc",
+  "round": "Seed",
+  "amt": 5.3,
+  "date": "2026-11-16",
+  "inv": "",
+  "fnd": "Tadd Miller",
+  "sec": "Construction",
+  "hq": "Indianapolis, IN",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2166882/000216688226000001/",
   "via": "SEC Form D"
  },
  {
@@ -767,6 +809,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2166218/000216621826000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Lcp Salt Lake City, Llc",
+  "round": "Seed",
+  "amt": 2.75,
+  "date": "2026-11-06",
+  "inv": "",
+  "fnd": "Glenn Gistis",
+  "sec": "Other",
+  "hq": "Plymouth, MA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2166732/000216673226000001/",
   "via": "SEC Form D"
  },
  {
@@ -1677,6 +1733,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2167001/000216700126000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Ac Minot, Llc",
+  "round": "Seed",
+  "amt": 1.84,
+  "date": "2026-10-28",
+  "inv": "",
+  "fnd": "N/A NHS Investment Services, LLC, N/A Aligned Capital, LLC, Norman Leslie, Sarah Koustrup",
+  "sec": "Commercial",
+  "hq": "Fargo, ND",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2167964/000143774926038649/",
   "via": "SEC Form D"
  },
  {
@@ -5250,6 +5320,20 @@
   "via": "SEC Form D"
  },
  {
+  "name": "Bath City Holding Co",
+  "round": "Seed",
+  "amt": 4.25,
+  "date": "2026-09-10",
+  "inv": "",
+  "fnd": "Andrew Stalbow, Abdallah Yafi, Ivan Hindshaw, Richard Rivlin",
+  "sec": "Other",
+  "hq": "Pacific Palisades, CA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2167894/000216789426000001/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Little Strategy, Llc",
   "round": "Seed",
   "amt": 3.5,
@@ -5460,6 +5544,20 @@
   "via": "SEC Form D"
  },
  {
+  "name": "55 Seventy Dc Llc",
+  "round": "Seed",
+  "amt": 2.2,
+  "date": "2026-08-21",
+  "inv": "",
+  "fnd": "Thomas Shuey",
+  "sec": "Restaurants",
+  "hq": "Washington, DC",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2162581/000216258126000001/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Pccd Investment, Llc",
   "round": "Seed",
   "amt": 5.25,
@@ -5513,6 +5611,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2113647/000211364726000004/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Upstage Ai, Inc.",
+  "round": "Seed",
+  "amt": 2.5,
+  "date": "2026-08-12",
+  "inv": "",
+  "fnd": "Kyungsil Roh, Eunjeong Park, Sunghun Kim, Hwalsuk Lee, Hanna Ryu",
+  "sec": "Other Technology",
+  "hq": "Burlingame, CA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2092692/000209269226000001/",
   "via": "SEC Form D"
  },
  {
@@ -6171,34 +6283,6 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2142358/000123191926001546/",
-  "via": "SEC Form D"
- },
- {
-  "name": "Lionsmark Firefly Investors, Llc",
-  "round": "Seed",
-  "amt": 3.01,
-  "date": "2025-12-02",
-  "inv": "",
-  "fnd": "Mark Barineau, Hudson Barineau, N/A Lionsmark Investment Group, LLC",
-  "sec": "Commercial",
-  "hq": "Houston, TX",
-  "web": "",
-  "li": "",
-  "src": "https://www.sec.gov/Archives/edgar/data/2155006/000215500626000001/",
-  "via": "SEC Form D"
- },
- {
-  "name": "Lightning Society Llc",
-  "round": "Seed",
-  "amt": 0.32,
-  "date": "2025-12-02",
-  "inv": "",
-  "fnd": "Timothy Phillips",
-  "sec": "Other",
-  "hq": "Brooklyn, NY",
-  "web": "",
-  "li": "",
-  "src": "https://www.sec.gov/Archives/edgar/data/2041354/000121390026109717/",
   "via": "SEC Form D"
  }
 ]
