@@ -1,5 +1,19 @@
 [
  {
+  "name": "Desert Oasis Rv Group Llc",
+  "round": "Seed",
+  "amt": 2.0,
+  "date": "2026-12-01",
+  "inv": "",
+  "fnd": "Chad Tabor, Kevin White",
+  "sec": "Commercial",
+  "hq": "Rockwall, TX",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2168210/000216821026000001/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Crimson Rose, Llc",
   "round": "Seed",
   "amt": 1.5,
@@ -154,6 +168,20 @@
   "via": "SEC Form D"
  },
  {
+  "name": "Brine Ai, Inc.",
+  "round": "Seed",
+  "amt": 0.6,
+  "date": "2026-11-20",
+  "inv": "",
+  "fnd": "Raymond Watts, Jr., Brian Kline, Robert Lee, John Chain",
+  "sec": "Other Technology",
+  "hq": "Miami, FL",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2166996/000216699626000001/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Blue Gum Series Of Loan Llc",
   "round": "Seed",
   "amt": 1.45,
@@ -168,6 +196,34 @@
   "via": "SEC Form D"
  },
  {
+  "name": "Drink Plural Llc",
+  "round": "Seed",
+  "amt": 0.35,
+  "date": "2026-11-19",
+  "inv": "",
+  "fnd": "Adriano Maciel",
+  "sec": "Manufacturing",
+  "hq": "Atlanta, GA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2168425/000216842526000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Infrawatt, Inc.",
+  "round": "Seed",
+  "amt": 0.5,
+  "date": "2026-11-19",
+  "inv": "",
+  "fnd": "Audrey Copeland",
+  "sec": "Other Energy",
+  "hq": "Camas, WA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2147521/000214752126000005/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Hpt Holdco Llc",
   "round": "Seed",
   "amt": 8.38,
@@ -179,6 +235,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2159498/000215949826000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Novara Materials, Inc.",
+  "round": "Seed",
+  "amt": 3.05,
+  "date": "2026-11-18",
+  "inv": "",
+  "fnd": "James Dickson, Gary Booth, Amy Heintz, Kent Helfrich, Matt McFarland",
+  "sec": "Manufacturing",
+  "hq": "Columbus, OH",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2168428/000216842826000001/",
   "via": "SEC Form D"
  },
  {
@@ -417,6 +487,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2167428/000216742826000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Keyz, Llc",
+  "round": "Seed",
+  "amt": 3.15,
+  "date": "2026-11-13",
+  "inv": "",
+  "fnd": "Andrew Higginbotham",
+  "sec": "Other",
+  "hq": "Chesterfield, MO",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2168184/000216818426000001/",
   "via": "SEC Form D"
  },
  {
@@ -3892,6 +3976,20 @@
   "via": "SEC Form D"
  },
  {
+  "name": "Land Ledger Group, Inc.",
+  "round": "Seed",
+  "amt": 0.5,
+  "date": "2026-10-01",
+  "inv": "",
+  "fnd": "Nathan Neinrich",
+  "sec": "Other",
+  "hq": "Cumming, IA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2158391/000215839126000001/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Bueno Ltd.",
   "round": "Seed",
   "amt": 2.4,
@@ -4505,6 +4603,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2160037/000216003726000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Barkley Home Llc",
+  "round": "Seed",
+  "amt": 0.59,
+  "date": "2026-09-25",
+  "inv": "",
+  "fnd": "Brent Barkley",
+  "sec": "Other Technology",
+  "hq": "Wichita, KS",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2168228/000216822826000001/",
   "via": "SEC Form D"
  },
  {
@@ -5628,6 +5740,20 @@
   "via": "SEC Form D"
  },
  {
+  "name": "Tactical Edge Systems, Inc.",
+  "round": "Seed",
+  "amt": 1.66,
+  "date": "2026-08-12",
+  "inv": "",
+  "fnd": "ERIK LIMPAECHER, MARK DONAHUE, ANDREW BARTHOLOMEW",
+  "sec": "Other Energy",
+  "hq": "Billerica, MA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2036405/000203640526000003/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Omnibuds, Inc.",
   "round": "Seed",
   "amt": 3.0,
@@ -5877,6 +6003,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2158211/000215821126000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Power Locker Usa Inc.",
+  "round": "Seed",
+  "amt": 0.3,
+  "date": "2026-06-09",
+  "inv": "",
+  "fnd": "PETER DYKOWSKI, JERRY SWON, JOHN SWON, JASON POTTINGER, SOLOMON ELIMIMIAN",
+  "sec": "Other Health Care",
+  "hq": "Bedminster, NJ",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2080992/000121390026126416/",
   "via": "SEC Form D"
  },
  {
