@@ -84,6 +84,34 @@
   "via": "SEC Form D"
  },
  {
+  "name": "Acp Dallas Ios Llc",
+  "round": "Seed",
+  "amt": 2.4,
+  "date": "2026-11-24",
+  "inv": "",
+  "fnd": "Gregory Khodara",
+  "sec": "Commercial",
+  "hq": "Beverly Hills, CA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2165941/000216594126000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Adara Therapeutics, Llc",
+  "round": "Seed",
+  "amt": 3.54,
+  "date": "2026-11-24",
+  "inv": "",
+  "fnd": "John Norris, Donald McDonnell, Nikki Heron",
+  "sec": "Biotechnology",
+  "hq": "Durham, NC",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2168139/000216813926000001/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "1145 Wash Blvd Llc",
   "round": "Seed",
   "amt": 0.71,
@@ -182,6 +210,20 @@
   "via": "SEC Form D"
  },
  {
+  "name": "Pacepoint Medical Inc.",
+  "round": "Seed",
+  "amt": 5.82,
+  "date": "2026-11-20",
+  "inv": "",
+  "fnd": "David Daniels, Lane Melchor, Jeff Chambers",
+  "sec": "Other Health Care",
+  "hq": "Petaluma, CA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2168588/000216858826000001/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Blue Gum Series Of Loan Llc",
   "round": "Seed",
   "amt": 1.45,
@@ -221,6 +263,48 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2147521/000214752126000005/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Cura Inc.",
+  "round": "Seed",
+  "amt": 0.5,
+  "date": "2026-11-19",
+  "inv": "",
+  "fnd": "Jennifer Elena, Sylvia Bonilla Zizumbo",
+  "sec": "Other Technology",
+  "hq": "Campbell, CA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2055215/000205521526000003/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Symbiosis Technologies, Inc.",
+  "round": "Seed",
+  "amt": 9.29,
+  "date": "2026-11-19",
+  "inv": "",
+  "fnd": "Liyam Chitayat",
+  "sec": "Other",
+  "hq": "Cambridge, MA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2167384/000216738426000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Three Oaks Co-Invest, Llc",
+  "round": "Seed",
+  "amt": 2.0,
+  "date": "2026-11-19",
+  "inv": "",
+  "fnd": "Zack Georgeson, Brent Reid, Joel Papageorge",
+  "sec": "Commercial",
+  "hq": "Larkspur, CA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2167364/000216736426000002/",
   "via": "SEC Form D"
  },
  {
@@ -504,6 +588,20 @@
   "via": "SEC Form D"
  },
  {
+  "name": "Fastlane Ai, Llc",
+  "round": "Seed",
+  "amt": 1.75,
+  "date": "2026-11-13",
+  "inv": "",
+  "fnd": "Jonathan John, Kyle Porter, James Conley",
+  "sec": "Other Technology",
+  "hq": "Atlanta, GA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2168476/000106299326006391/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Mtntough Inc.",
   "round": "Seed",
   "amt": 1.24,
@@ -753,6 +851,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2159366/000215936626000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Hg Industrial 2026, Llc",
+  "round": "Seed",
+  "amt": 5.25,
+  "date": "2026-11-09",
+  "inv": "",
+  "fnd": "Shane Hageman",
+  "sec": "Other",
+  "hq": "Carmel, IN",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2166895/000216689526000001/",
   "via": "SEC Form D"
  },
  {
@@ -5303,6 +5415,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2146457/000214645726000002/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Dunnellon Strip Llc",
+  "round": "Seed",
+  "amt": 1.15,
+  "date": "2026-09-16",
+  "inv": "",
+  "fnd": "Nicholas Jones",
+  "sec": "Commercial",
+  "hq": "Orlando, FL",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2154050/000215405026000004/",
   "via": "SEC Form D"
  },
  {
