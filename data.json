@@ -1,5 +1,19 @@
 [
  {
+  "name": "Newport Landvest6, Llc",
+  "round": "Seed",
+  "amt": 5.45,
+  "date": "2026-12-14",
+  "inv": "",
+  "fnd": "David Chang",
+  "sec": "Residential",
+  "hq": "Newport News, VA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2170332/000217033226000001/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Desert Oasis Rv Group Llc",
   "round": "Seed",
   "amt": 2.0,
@@ -25,6 +39,48 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2170166/000217016626000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Arrive Accounting, Inc.",
+  "round": "Seed",
+  "amt": 8.78,
+  "date": "2026-12-01",
+  "inv": "",
+  "fnd": "Steven Gelley",
+  "sec": "Business Services",
+  "hq": "Parkland, FL",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2167472/000216747226000002/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Margaux New York, Inc.",
+  "round": "Seed",
+  "amt": 5.02,
+  "date": "2026-12-01",
+  "inv": "",
+  "fnd": "Alexa Buckley, Sarah Pierson, Walter Buckley III, Lawrence Berger, Lindsey Irvine, Emily Gill",
+  "sec": "Retailing",
+  "hq": "New York, NY",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/1670989/000167098926000005/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Northwest Strategy Llc",
+  "round": "Seed",
+  "amt": 2.52,
+  "date": "2026-12-01",
+  "inv": "",
+  "fnd": "Zachary Fugman, Xue Xu",
+  "sec": "Commercial",
+  "hq": "Houston, TX",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2169353/000216935326000001/",
   "via": "SEC Form D"
  },
  {
@@ -95,6 +151,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2168584/000216858426000002/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Bolton Septic Parent, Inc.",
+  "round": "Seed",
+  "amt": 2.0,
+  "date": "2026-11-25",
+  "inv": "",
+  "fnd": "Scott Tharp, Patrick Walden, Evan Ufer",
+  "sec": "Other",
+  "hq": "Ypsilanti, MI",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2170027/000217002726000001/",
   "via": "SEC Form D"
  },
  {
@@ -2489,6 +2559,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2164404/000216440426000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Myrians Inc",
+  "round": "Seed",
+  "amt": 0.3,
+  "date": "2026-10-22",
+  "inv": "",
+  "fnd": "Myra Zomer",
+  "sec": "Other",
+  "hq": "Sioux Falls, SD",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2165165/000216516526000002/",
   "via": "SEC Form D"
  },
  {
@@ -6216,6 +6300,20 @@
   "via": "SEC Form D"
  },
  {
+  "name": "Harbor Opco, Inc.",
+  "round": "Seed",
+  "amt": 3.38,
+  "date": "2026-06-14",
+  "inv": "",
+  "fnd": "Albert Cai, Nathan Leung",
+  "sec": "Other Technology",
+  "hq": "Dover, DE",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2149639/000214963926000001/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Power Locker Usa Inc.",
   "round": "Seed",
   "amt": 0.3,
@@ -6619,20 +6717,6 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2117148/000211714826000001/",
-  "via": "SEC Form D"
- },
- {
-  "name": "Crazylive, Inc.",
-  "round": "Seed",
-  "amt": 2.5,
-  "date": "2025-12-15",
-  "inv": "",
-  "fnd": "Wei Wang",
-  "sec": "Other",
-  "hq": "Arcadia, CA",
-  "web": "",
-  "li": "",
-  "src": "https://www.sec.gov/Archives/edgar/data/2159226/000168316826008008/",
   "via": "SEC Form D"
  }
 ]
