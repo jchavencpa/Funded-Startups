@@ -14,6 +14,34 @@
   "via": "SEC Form D"
  },
  {
+  "name": "Parcel Systems Inc.",
+  "round": "Seed",
+  "amt": 6.0,
+  "date": "2026-12-09",
+  "inv": "",
+  "fnd": "Ryan Jacobs, Tucker Moffat, Amanda Herson, Ty Findley",
+  "sec": "Other Technology",
+  "hq": "Woburn, MA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2023614/000202361426000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "7001 Sewells Point Rd, Llc",
+  "round": "Seed",
+  "amt": 7.8,
+  "date": "2026-12-04",
+  "inv": "",
+  "fnd": "Matthew Fischer, Brian Ehardt, Aaron Giarrana",
+  "sec": "Residential",
+  "hq": "Norfolk, VA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2169991/000216999126000001/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Desert Oasis Rv Group Llc",
   "round": "Seed",
   "amt": 2.0,
@@ -84,6 +112,62 @@
   "via": "SEC Form D"
  },
  {
+  "name": "Arkhaus Vessels Llc",
+  "round": "Seed",
+  "amt": 0.34,
+  "date": "2026-12-01",
+  "inv": "",
+  "fnd": "Sam Payrovi",
+  "sec": "Manufacturing",
+  "hq": "Miami, FL",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2169596/000216959626000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Expora Therapeutics, Inc.",
+  "round": "Seed",
+  "amt": 0.78,
+  "date": "2026-12-01",
+  "inv": "",
+  "fnd": "Walter Colsman, Nicholas Pirolli, Sam Rothstein",
+  "sec": "Other Health Care",
+  "hq": "Frederick, MD",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2170191/000217019126000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Klothea Bio, Inc.",
+  "round": "Seed",
+  "amt": 9.92,
+  "date": "2026-12-01",
+  "inv": "",
+  "fnd": "Jeffrey Madden, Agustin Fernandez Santana III, Olivier Jarry, Walter Schmidt, Petr Sramek",
+  "sec": "Other Health Care",
+  "hq": "Miami, FL",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2042705/000204270526000008/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Petfive Brands Global Holding Inc.",
+  "round": "Seed",
+  "amt": 10.0,
+  "date": "2026-12-01",
+  "inv": "",
+  "fnd": "Pedro Bastos, Andre Santos, Marcos Jorge Leon, Jose Perez Carballo, Jose Canto, Fernando Nido, Gustavo Loducca",
+  "sec": "Other",
+  "hq": "Fort Lauderdale, FL",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2014531/000201453126000004/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Crimson Rose, Llc",
   "round": "Seed",
   "amt": 1.5,
@@ -109,6 +193,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2169698/000216969826000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Sovra Ai, Inc.",
+  "round": "Seed",
+  "amt": 6.11,
+  "date": "2026-11-30",
+  "inv": "",
+  "fnd": "David Dezso, Joseph Musselman, Adam Bell",
+  "sec": "Other Technology",
+  "hq": "Houston, TX",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2170726/000217072626000001/",
   "via": "SEC Form D"
  },
  {
@@ -599,6 +697,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2166882/000216688226000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Beckley Clinical, P.B.C.",
+  "round": "Seed",
+  "amt": 8.6,
+  "date": "2026-11-16",
+  "inv": "",
+  "fnd": "Joshua Stevens, Rock Feilding-Mellen, Daniel Love, Suprotik Basu, Michael Cotton, Jennifer Hotes",
+  "sec": "Other Health Care",
+  "hq": "Nashua, NH",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2134887/000213488726000002/",
   "via": "SEC Form D"
  },
  {
@@ -1565,6 +1677,34 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2161528/000091228226001507/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Acclaim Software, Inc.",
+  "round": "Seed",
+  "amt": 7.38,
+  "date": "2026-11-02",
+  "inv": "",
+  "fnd": "Jared King, Matthew Teumer, Nnamdi Okike",
+  "sec": "Other Technology",
+  "hq": "Austin, TX",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2165715/000216571526000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Farm Profit Manager, Inc.",
+  "round": "Seed",
+  "amt": 0.3,
+  "date": "2026-11-02",
+  "inv": "",
+  "fnd": "Chris Barron, Alissa Barron, Shay Foulk, Paul Neiffer, Scott Klososky",
+  "sec": "Other Technology",
+  "hq": "Rowley, IA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2170175/000217017526000001/",
   "via": "SEC Form D"
  },
  {
