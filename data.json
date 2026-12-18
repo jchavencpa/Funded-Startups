@@ -1,5 +1,19 @@
 [
  {
+  "name": "Lcp Indy 32Nd Llc",
+  "round": "Seed",
+  "amt": 0.5,
+  "date": "2026-12-16",
+  "inv": "",
+  "fnd": "Jacob Mutz",
+  "sec": "Commercial",
+  "hq": "Denver, CO",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2169841/000216984126000001/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Newport Landvest6, Llc",
   "round": "Seed",
   "amt": 5.45,
@@ -28,6 +42,20 @@
   "via": "SEC Form D"
  },
  {
+  "name": "Ross Lane Development, Llc - Lakepointe Series",
+  "round": "Seed",
+  "amt": 3.0,
+  "date": "2026-12-08",
+  "inv": "",
+  "fnd": "Tommy Scofield, Ari Rosenthal",
+  "sec": "Residential",
+  "hq": "Plainfield, IL",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2170635/000217063526000001/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "7001 Sewells Point Rd, Llc",
   "round": "Seed",
   "amt": 7.8,
@@ -39,6 +67,62 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2169991/000216999126000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Lotus Hospitality Llc",
+  "round": "Seed",
+  "amt": 2.2,
+  "date": "2026-12-04",
+  "inv": "",
+  "fnd": "Priti Patel",
+  "sec": "Lodging and Conventions",
+  "hq": "Manvel, TX",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2170740/000217074026000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Csv Rythm Health Ii Llc",
+  "round": "Seed",
+  "amt": 6.0,
+  "date": "2026-12-03",
+  "inv": "",
+  "fnd": "Vasudev Kulkarni",
+  "sec": "Other",
+  "hq": "New York, NY",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2170188/000217018826000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Hello Soju Inc.",
+  "round": "Seed",
+  "amt": 5.0,
+  "date": "2026-12-03",
+  "inv": "",
+  "fnd": "Elisabeth Baron, Felicia Gallagher, Ted Schlein, Taylor Jones, Nick Schlein, Dan Ginsberg, Sandey Kang",
+  "sec": "Other",
+  "hq": "Venice, CA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2041443/000119312526501066/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Dealercopilot.Ai, Inc.",
+  "round": "Seed",
+  "amt": 5.0,
+  "date": "2026-12-02",
+  "inv": "",
+  "fnd": "Evan Berney, Todd Caputo, Michael Bor, David Hudson, Tony Rimas",
+  "sec": "Other Technology",
+  "hq": "Charleston, SC",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2170244/000217024426000001/",
   "via": "SEC Form D"
  },
  {
@@ -165,6 +249,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2014531/000201453126000004/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Power Elements, Inc.",
+  "round": "Seed",
+  "amt": 2.0,
+  "date": "2026-12-01",
+  "inv": "",
+  "fnd": "Raymond Power, Curt McClellan",
+  "sec": "Other",
+  "hq": "Plano, TX",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2163246/000216324626000002/",
   "via": "SEC Form D"
  },
  {
@@ -543,6 +641,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2168428/000216842826000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Trulogik Inc.",
+  "round": "Seed",
+  "amt": 2.25,
+  "date": "2026-11-18",
+  "inv": "",
+  "fnd": "Sumeet Seth",
+  "sec": "Other Technology",
+  "hq": "Baltimore, MD",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2170440/000217044026000001/",
   "via": "SEC Form D"
  },
  {
@@ -6647,6 +6759,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2069196/000206919626000002/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Table Labs Inc.",
+  "round": "Seed",
+  "amt": 1.0,
+  "date": "2026-05-06",
+  "inv": "",
+  "fnd": "Vishal Talasani, Jared Hecht",
+  "sec": "Other",
+  "hq": "Brooklyn, NY",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2157174/000123191926001733/",
   "via": "SEC Form D"
  },
  {
