@@ -1,5 +1,47 @@
 [
  {
+  "name": "Forsyth Asset Management Ltd",
+  "round": "Seed",
+  "amt": 0.5,
+  "date": "2026-12-18",
+  "inv": "",
+  "fnd": "TABER TIM",
+  "sec": "Business Services",
+  "hq": "Denver, CO",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2106399/000210639926000004/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Mvg Rise Pinnacle Llc",
+  "round": "Seed",
+  "amt": 1.24,
+  "date": "2026-12-17",
+  "inv": "",
+  "fnd": "Aaron Rocha, Benjamin Frelka, Brennan Schlagbaum",
+  "sec": "Residential",
+  "hq": "Phoenix, AZ",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2164950/000216495026000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Spc Pinnacle Llc",
+  "round": "Seed",
+  "amt": 6.72,
+  "date": "2026-12-17",
+  "inv": "",
+  "fnd": "Jeremy Dyer",
+  "sec": "Residential",
+  "hq": "Lake Elmo, MN",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2163512/000216351226000001/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Lcp Indy 32Nd Llc",
   "round": "Seed",
   "amt": 0.5,
@@ -42,6 +84,20 @@
   "via": "SEC Form D"
  },
  {
+  "name": "York Taw Port Charlotte Fl I Owner Llc",
+  "round": "Seed",
+  "amt": 2.47,
+  "date": "2026-12-09",
+  "inv": "",
+  "fnd": "Alex Meshechok, Travis Winston",
+  "sec": "Commercial",
+  "hq": "Miami Beach, FL",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2170002/000217000226000001/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Ross Lane Development, Llc - Lakepointe Series",
   "round": "Seed",
   "amt": 3.0,
@@ -53,6 +109,34 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2170635/000217063526000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Cw Provo, Llc",
+  "round": "Seed",
+  "amt": 1.5,
+  "date": "2026-12-07",
+  "inv": "",
+  "fnd": "Colin Wright, Darlene Carter, Holton Hunsaker",
+  "sec": "Residential",
+  "hq": "Centerville, UT",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2170712/000217071226000002/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Pace Surgical, Inc.",
+  "round": "Seed",
+  "amt": 0.5,
+  "date": "2026-12-07",
+  "inv": "",
+  "fnd": "Jeffrey O'Donnell Sr., Jeffrey O'Donnell, Jr., William Rhoda, Harry Hall, IV, Nicholas Pachuda",
+  "sec": "Other Health Care",
+  "hq": "Malvern, PA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/1987157/000198715726000002/",
   "via": "SEC Form D"
  },
  {
@@ -84,6 +168,20 @@
   "via": "SEC Form D"
  },
  {
+  "name": "Wheelhouse Associates, Inc.",
+  "round": "Seed",
+  "amt": 2.55,
+  "date": "2026-12-04",
+  "inv": "",
+  "fnd": "Jonathan Spadaford, Michael Lawrence, David Adelman",
+  "sec": "Other",
+  "hq": "Wayne, PA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2166089/000216608926000001/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Csv Rythm Health Ii Llc",
   "round": "Seed",
   "amt": 6.0,
@@ -109,6 +207,34 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2041443/000119312526501066/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Dash 2 Dynamics, Inc.",
+  "round": "Seed",
+  "amt": 1.48,
+  "date": "2026-12-03",
+  "inv": "",
+  "fnd": "David Silverman, Michael Ameche, Heather Stevenson, Barrett Yates-Mack",
+  "sec": "Other Technology",
+  "hq": "Mclean, VA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2170238/000217023826000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Virt Inc.",
+  "round": "Seed",
+  "amt": 6.25,
+  "date": "2026-12-03",
+  "inv": "",
+  "fnd": "Julian Goldstein, Michael Gamson",
+  "sec": "Other Technology",
+  "hq": "Highland Park, IL",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/1972695/000197269526000001/",
   "via": "SEC Form D"
  },
  {
@@ -263,6 +389,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2163246/000216324626000002/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Paragility, Inc.",
+  "round": "Seed",
+  "amt": 0.5,
+  "date": "2026-12-01",
+  "inv": "",
+  "fnd": "Shane Cruz, Cem Varon, Brandon Cruz",
+  "sec": "Other Technology",
+  "hq": "Chicago, IL",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2171203/000217120326000001/",
   "via": "SEC Form D"
  },
  {
@@ -459,6 +599,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2166955/000216695526000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Two Oaks Drive Llc",
+  "round": "Seed",
+  "amt": 1.3,
+  "date": "2026-11-23",
+  "inv": "",
+  "fnd": "Joseph Back, Michael Zhu",
+  "sec": "Commercial",
+  "hq": "Lexington, KY",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2170260/000217026026000001/",
   "via": "SEC Form D"
  },
  {
@@ -1201,6 +1355,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2166895/000216689526000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Nomad Therapeutics Llc",
+  "round": "Seed",
+  "amt": 1.0,
+  "date": "2026-11-09",
+  "inv": "",
+  "fnd": "John Rack Gomer, Alexander Gill, Jason Parks",
+  "sec": "Other Health Care",
+  "hq": "Seattle, WA",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2171097/000217109726000001/",
   "via": "SEC Form D"
  },
  {
@@ -2534,6 +2702,20 @@
   "via": "SEC Form D"
  },
  {
+  "name": "College 12 Llc",
+  "round": "Seed",
+  "amt": 0.8,
+  "date": "2026-10-25",
+  "inv": "",
+  "fnd": "ARN CENEDELLA, DAN ROWLEY, BRIAN WALSH",
+  "sec": "Commercial",
+  "hq": "Greenville, SC",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2169797/000213471826000131/",
+  "via": "SEC Form D"
+ },
+ {
   "name": "Rich Rising Group, Inc",
   "round": "Seed",
   "amt": 1.0,
@@ -3511,6 +3693,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2165248/000216524826000001/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Pr1Me Healx Institute, Llc",
+  "round": "Seed",
+  "amt": 0.38,
+  "date": "2026-10-14",
+  "inv": "",
+  "fnd": "Ryan Hanson, Elizabeth Duffy, Christopher Jones, Randal Mullings, Daniel Lynch, Sebastian Deluca, Frank Deluca",
+  "sec": "Other Health Care",
+  "hq": "West Palm Beach, FL",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2167890/000216789026000001/",
   "via": "SEC Form D"
  },
  {
@@ -6283,6 +6479,20 @@
   "web": "",
   "li": "",
   "src": "https://www.sec.gov/Archives/edgar/data/2158873/000215887326000002/",
+  "via": "SEC Form D"
+ },
+ {
+  "name": "Reliever, Inc.",
+  "round": "Seed",
+  "amt": 3.0,
+  "date": "2026-08-11",
+  "inv": "",
+  "fnd": "Jason Campana, Jeffrey Hinck, Justin Kaufenberg",
+  "sec": "Other",
+  "hq": "Minneapolis, MN",
+  "web": "",
+  "li": "",
+  "src": "https://www.sec.gov/Archives/edgar/data/2151388/000143774926040264/",
   "via": "SEC Form D"
  },
  {
